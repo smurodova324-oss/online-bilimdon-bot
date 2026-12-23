@@ -1,0 +1,207 @@
+[
+  {
+    "title": "Matematika — 2-sinf (20 savol)",
+    "questions": [
+      {
+        "question": "800 − 475 ayirmaning qiymatini toping.",
+        "options": [
+          "325",
+          "335",
+          "315",
+          "345"
+        ],
+        "answer": 0
+      },
+      {
+        "question": "900 − 468 ni hisoblang.",
+        "options": [
+          "422",
+          "442",
+          "432",
+          "452"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "378 + 195 + 216 yig‘indisini toping.",
+        "options": [
+          "789",
+          "779",
+          "799",
+          "769"
+        ],
+        "answer": 0
+      },
+      {
+        "question": "520 + 80 + 60 + 40 ifodaning qiymatini toping.",
+        "options": [
+          "680",
+          "690",
+          "710",
+          "700"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "1 metr necha detsimetrga teng?",
+        "options": [
+          "100 dm",
+          "10 dm",
+          "1000 dm",
+          "1 dm"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "9 dm necha santimetrga teng?",
+        "options": [
+          "90 cm",
+          "9 cm",
+          "900 cm",
+          "19 cm"
+        ],
+        "answer": 0
+      },
+      {
+        "question": "700 mm necha detsimetrga teng?",
+        "options": [
+          "70 dm",
+          "17 dm",
+          "7 dm",
+          "700 dm"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "5 dm 4 cm necha santimetr bo‘ladi?",
+        "options": [
+          "45 cm",
+          "504 cm",
+          "59 cm",
+          "54 cm"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "6 m 3 dm necha santimetrga teng?",
+        "options": [
+          "603 cm",
+          "630 cm",
+          "360 cm",
+          "63 cm"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "4 dm 5 cm necha millimetrga teng?",
+        "options": [
+          "45 mm",
+          "405 mm",
+          "450 mm",
+          "540 mm"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "8 cm necha millimetrga teng?",
+        "options": [
+          "8 mm",
+          "800 mm",
+          "18 mm",
+          "80 mm"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "1000 − 586 ni hisoblang.",
+        "options": [
+          "424",
+          "414",
+          "404",
+          "434"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "x + 263 = 900. Noma’lum sonni toping.",
+        "options": [
+          "647",
+          "627",
+          "637",
+          "657"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "7 m 2 dm 5 cm necha santimetr bo‘ladi?",
+        "options": [
+          "725 cm",
+          "752 cm",
+          "705 cm",
+          "275 cm"
+        ],
+        "answer": 0
+      },
+      {
+        "question": "5 dm 6 cm 4 mm necha millimetrga teng?",
+        "options": [
+          "546 mm",
+          "654 mm",
+          "560 mm",
+          "564 mm"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "2 m 45 cm necha santimetrga teng?",
+        "options": [
+          "225 cm",
+          "245 cm",
+          "204 cm",
+          "450 cm"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Bo‘yi 76 m, eni 48 m bo‘lgan to‘g‘ri to‘rtburchak perimetrini toping.",
+        "options": [
+          "124 m",
+          "238 m",
+          "248 m",
+          "258 m"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Birinchi qutida 235 ta qalam bor. Ikkinchisida undan 47 ta kam. Ikkalasida jami nechta qalam bor?",
+        "options": [
+          "413 ta",
+          "433 ta",
+          "470 ta",
+          "423 ta"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Kutubxonada 286 ta ertak kitobi bor. Ilmiy kitoblar undan 154 ta ko‘p. Jami nechta kitob bor?",
+        "options": [
+          "726 ta",
+          "440 ta",
+          "594 ta",
+          "736 ta"
+        ],
+        "answer": 0
+      },
+      {
+        "question": "140 + 75 + 45 + 30 + 110 yig‘indisini toping.",
+        "options": [
+          "390",
+          "400",
+          "410",
+          "420"
+        ],
+        "answer": 1
+      }
+    ]
+  }
+]

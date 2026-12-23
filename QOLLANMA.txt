@@ -1,0 +1,25 @@
+TOPQIR BOLAJON TELEGRAM BOTI
+
+1) Kompyuterga Python 3.10+ o'rnating.
+2) Terminal/CMD orqali loyiha papkasiga o'ting.
+3) pip install -r requirements.txt
+4) BotFather tokenini BOT_TOKEN muhit o'zgaruvchisiga kiriting.
+5) ADMIN_IDS ga o'qituvchining Telegram raqamli ID sini kiriting.
+6) python bot.py
+
+Windows PowerShell:
+$env:BOT_TOKEN="BOTFATHER_TOKEN"
+$env:ADMIN_IDS="123456789"
+python bot.py
+
+Linux/macOS:
+export BOT_TOKEN="BOTFATHER_TOKEN"
+export ADMIN_IDS="123456789"
+python bot.py
+
+O'qituvchi /addtest buyrug'i bilan yangi testni JSON shaklida qo'shadi.
+Javob indekslari: A=0, B=1, C=2, D=3.
+Sertifikat darajalari: 90-100 SUPER BILIMDON; 80-89 A'LOCHI O'QUVCHI;
+70-79 BILIMDON O'QUVCHI; 60-69 TIRISHQOQ O'QUVCHI; 0-59 ISHTIROKCHI.
+
+Tokenni hech kimga bermang. Bot ishlashi uchun kompyuter yoki server doim internetda va yoqilgan bo'lishi kerak.
